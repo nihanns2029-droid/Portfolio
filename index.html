@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nihan N S — Portfolio // AI & Data Science</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Nihan N S, Second-Year B.Tech AI & Data Science Student. Exploring Deep Learning, Predictive Analytics, and High-Performance Frontend Systems.">
+    <meta name="keywords" content="Nihan N S, Nihan, AI, Data Science, Portfolio, B.Tech, Student, Python, Web Developer, Brutalist Design">
+    <meta name="author" content="Nihan N S">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Top Meta HUD Bar -->
+    <div class="hud-bar">
+        <div class="hud-left">
+            <span class="hud-tag">STATUS // ACTIVE_RESEARCH</span>
+            <span class="hud-divider">|</span>
+            <span class="hud-tag">LOC // IN_DL</span>
+        </div>
+        <div class="hud-center">
+            <span class="hud-title">NIHAN N S // PORTFOLIO v2.0</span>
+        </div>
+        <div class="hud-right">
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode">
+                <span class="toggle-icon-wrapper">
+                    <i data-feather="sun" class="sun-icon"></i>
+                    <i data-feather="moon" class="moon-icon"></i>
+                </span>
+                <span class="toggle-text">MODE_DARK</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Outer Container with Editorial Borders -->
+    <div class="grid-container">
+        
+        <!-- Hero Section Grid Block -->
+        <header id="hero" class="grid-row hero-row">
+            <!-- Hero Left: Big Typographic Poster -->
+            <div class="grid-cell col-8 hero-title-cell">
+                <div class="editorial-stamp">
+                    <span class="stamp-code">NO. 8234-AI-DS</span>
+                    <span class="stamp-bar"></span>
+                    <span class="stamp-text">EST. 2024</span>
+                </div>
+                <h1 class="hero-title">
+                    .NIHAN<br>
+                    <span class="text-stroke">N S</span>
+                </h1>
+                <div class="hero-role-block">
+                    <div class="role-title">SECOND-YEAR B.TECH STUDENT</div>
+                    <div class="role-desc">ARTIFICIAL INTELLIGENCE & DATA SCIENCE</div>
+                </div>
+                <div class="hero-meta-grid">
+                    <div class="meta-item">
+                        <span class="meta-label">FOCUS //</span>
+                        <span class="meta-val">Deep Learning & Analytics</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">CURRENT //</span>
+                        <span class="meta-val">Model Optimization & Editorial UI</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hero Right: Interactive Table of Contents & Profile Stamp -->
+            <div class="grid-cell col-4 hero-toc-cell">
+                <div class="toc-header">
+                    <span class="toc-title">TABLE OF CONTENTS</span>
+                    <span class="toc-badge">06_INDEX</span>
+                </div>
+                <nav class="toc-nav">
+                    <a href="#about" class="toc-link active" data-index="01">
+                        <span class="link-num">01.</span>
+                        <span class="link-name">ABOUT ME</span>
+                        <i data-feather="arrow-right" class="link-arrow"></i>
+                    </a>
+                    <a href="#skills" class="toc-link" data-index="02">
+                        <span class="link-num">02.</span>
+                        <span class="link-name">SKILLS & SYSTEMS</span>
+                        <i data-feather="arrow-right" class="link-arrow"></i>
+                    </a>
+                    <a href="#projects" class="toc-link" data-index="03">
+                        <span class="link-num">03.</span>
+                        <span class="link-name">CASE STUDIES</span>
+                        <i data-feather="arrow-right" class="link-arrow"></i>
+                    </a>
+                    <a href="#experience" class="toc-link" data-index="04">
+                        <span class="link-num">04.</span>
+                        <span class="link-name">TIMELINE & CLUBS</span>
+                        <i data-feather="arrow-right" class="link-arrow"></i>
+                    </a>
+                    <a href="#education" class="toc-link" data-index="05">
+                        <span class="link-num">05.</span>
+                        <span class="link-name">ACADEMICS</span>
+                        <i data-feather="arrow-right" class="link-arrow"></i>
+                    </a>
+                    <a href="#contact" class="toc-link" data-index="06">
+                        <span class="link-num">06.</span>
+                        <span class="link-name">CONTACT INQUIRY</span>
+                        <i data-feather="arrow-right" class="link-arrow"></i>
+                    </a>
+                </nav>
+                <div class="toc-footer">
+                    <div class="generative-badge">
+                        <svg width="40" height="40" viewBox="0 0 100 100" class="rotating-badge">
+                            <path id="curve" fill="none" d="M 12, 50 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0" />
+                            <text class="rotating-badge-text">
+                                <textPath href="#curve">
+                                    • DATA SCIENCE • ARTIFICIAL INTELLIGENCE
+                                </textPath>
+                            </text>
+                        </svg>
+                        <div class="generative-badge-inner">AI</div>
+                    </div>
+                    <div class="toc-details">
+                        <span class="details-spec">SYS_INIT // OK</span>
+                        <span class="details-spec">TEMP // 36.5°C</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Section: About Me -->
+        <section id="about" class="grid-row about-row">
+            <!-- Left Sidebar Section Label -->
+            <div class="grid-cell col-2 section-sidebar">
+                <div class="vertical-label">.ABOUT ME</div>
+                <div class="vertical-number">01</div>
+            </div>
+            
+            <!-- Main Content: Bio and Graphical Node Display -->
+            <div class="grid-cell col-6 bio-content-cell">
+                <div class="content-tag">STATEMENT_OF_PURPOSE</div>
+                <h2 class="section-big-title">BRIDGING THE GAP BETWEEN RAW DATA AND CREATIVE LOGIC.</h2>
+                <div class="bio-paragraphs">
+                    <p>I am a second-year undergraduate student pursuing my B.Tech in Artificial Intelligence & Data Science. I focus on developing clean, computational models to process complex datasets while wrapping them in modular, beautiful, and highly accessible user interfaces.</p>
+                    <p>I believe that algorithms shouldn't exist in a vacuum. A model is only as powerful as its visibility, which is why I merge deep learning techniques with premium frontend design systems to tell compelling visual stories with data.</p>
+                </div>
+                <div class="stat-banner">
+                    <div class="stat-box">
+                        <span class="stat-num">2+</span>
+                        <span class="stat-label">YEARS TECH DEV</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">12+</span>
+                        <span class="stat-label">COMPLETED PROJS</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">9.2</span>
+                        <span class="stat-label">ACADEMIC CGPA</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid-cell col-4 graphic-cell">
+                <div class="graphic-wrapper">
+                    <!-- Generative Vector Graph Representation -->
+                    <svg viewBox="0 0 200 200" class="vector-grid-graphic">
+                        <defs>
+                            <pattern id="dot-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                                <circle cx="2" cy="2" r="1.5" class="svg-dot" />
+                            </pattern>
+                        </defs>
+                        <rect width="100%" height="100%" fill="url(#dot-pattern)" />
+                        <!-- Neural Net Node Paths -->
+                        <line x1="40" y1="40" x2="100" y2="70" class="svg-edge animate-edge" />
+                        <line x1="40" y1="40" x2="60" y2="140" class="svg-edge animate-edge" />
+                        <line x1="100" y1="70" x2="160" y2="50" class="svg-edge animate-edge" />
+                        <line x1="100" y1="70" x2="140" y2="130" class="svg-edge animate-edge" />
+                        <line x1="60" y1="140" x2="140" y2="130" class="svg-edge animate-edge" />
+                        <line x1="160" y1="50" x2="140" y2="130" class="svg-edge animate-edge" />
+                        <!-- Nodes -->
+                        <circle cx="40" cy="40" r="8" class="svg-node node-red" />
+                        <circle cx="100" cy="70" r="12" class="svg-node node-black" />
+                        <circle cx="60" cy="140" r="10" class="svg-node node-black" />
+                        <circle cx="160" cy="50" r="7" class="svg-node node-black" />
+                        <circle cx="140" cy="130" r="9" class="svg-node node-red" />
+                        <!-- Matrix text lines -->
+                        <text x="45" y="32" class="svg-text">NODE_01:IN</text>
+                        <text x="108" y="80" class="svg-text">WEIGHT_TENS</text>
+                        <text x="145" y="145" class="svg-text">NODE_OUT:98.4%</text>
+                    </svg>
+                    <div class="graphic-caption">
+                        <span>FIG_01: NEURAL TENSOR FLOW SIMULATION</span>
+                        <span>[REAL_TIME]</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Skills & Systems -->
+        <section id="skills" class="grid-row skills-row">
+            <!-- Left Sidebar Section Label -->
+            <div class="grid-cell col-2 section-sidebar">
+                <div class="vertical-label">.SKILLS</div>
+                <div class="vertical-number">02</div>
+            </div>
+            
+            <!-- Skills Categories -->
+            <div class="grid-cell col-5 skills-cat-cell">
+                <div class="content-tag">CORE_DOMAINS</div>
+                <h2 class="section-cell-title">ANALYTICAL & DEVELOPMENTAL INDEX</h2>
+                
+                <div class="skills-wrapper">
+                    <!-- Category: Data Science & AI -->
+                    <div class="skill-category">
+                        <h3 class="skill-cat-title">01 / ARTIFICIAL INTELLIGENCE & MACHINE LEARNING</h3>
+                        <div class="skill-item-row">
+                            <span class="skill-name">Python / PyTorch / TensorFlow</span>
+                            <div class="skill-bar-outer">
+                                <div class="skill-bar-inner" style="width: 88%"></div>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-item-row">
+                            <span class="skill-name">Scikit-Learn / Predictive Modeling</span>
+                            <div class="skill-bar-outer">
+                                <div class="skill-bar-inner" style="width: 82%"></div>
+                            </div>
+                            <span class="skill-percent">82%</span>
+                        </div>
+                        <div class="skill-item-row">
+                            <span class="skill-name">Data Analytics / Pandas / SQL</span>
+                            <div class="skill-bar-outer">
+                                <div class="skill-bar-inner" style="width: 90%"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Category: Frontend & Design -->
+                    <div class="skill-category">
+                        <h3 class="skill-cat-title">02 / INTERACTION ARCHITECTURE & FIGMA</h3>
+                        <div class="skill-item-row">
+                            <span class="skill-name">Semantic HTML5 / Vanilla CSS3 / Modern JS</span>
+                            <div class="skill-bar-outer">
+                                <div class="skill-bar-inner" style="width: 85%"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-item-row">
+                            <span class="skill-name">TailwindCSS / Layout Grids</span>
+                            <div class="skill-bar-outer">
+                                <div class="skill-bar-inner" style="width: 80%"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-item-row">
+                            <span class="skill-name">Interface Design / Wireframing / Figma</span>
+                            <div class="skill-bar-outer">
+                                <div class="skill-bar-inner" style="width: 75%"></div>
+                            </div>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Graphic Performance bars (Swiss Poster Style) -->
+            <div class="grid-cell col-5 skills-graphics-cell">
+                <div class="content-tag">GRAPHIC_LEVELS</div>
+                <h2 class="section-cell-title">SYSTEM ROBUSTNESS MEASURE</h2>
+                <div class="visual-level-grids">
+                    <div class="level-column">
+                        <div class="column-level-fill lvl-1" data-level="80">
+                            <span class="column-level-percentage">80%</span>
+                        </div>
+                        <span class="column-level-label">MODEL_TRAIN</span>
+                    </div>
+                    <div class="level-column">
+                        <div class="column-level-fill lvl-2" data-level="60">
+                            <span class="column-level-percentage">60%</span>
+                        </div>
+                        <span class="column-level-label">UI_MICRO_INT</span>
+                    </div>
+                    <div class="level-column">
+                        <div class="column-level-fill lvl-3" data-level="92">
+                            <span class="column-level-percentage">92%</span>
+                        </div>
+                        <span class="column-level-label">DATA_ANALYSIS</span>
+                    </div>
+                </div>
+                <div class="skills-tech-tags">
+                    <span class="tech-tag">GIT</span>
+                    <span class="tech-tag">JUPYTER</span>
+                    <span class="tech-tag">TABLEAU</span>
+                    <span class="tech-tag">STREAMLIT</span>
+                    <span class="tech-tag">NUMPY</span>
+                    <span class="tech-tag">MATPLOTLIB</span>
+                    <span class="tech-tag">POSTGRESQL</span>
+                    <span class="tech-tag">DOCKER</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Case Studies / Projects -->
+        <section id="projects" class="grid-row projects-row">
+            <!-- Left Sidebar Section Label -->
+            <div class="grid-cell col-2 section-sidebar">
+                <div class="vertical-label">.WORKS</div>
+                <div class="vertical-number">03</div>
+            </div>
+            
+            <!-- Case Study 1 -->
+            <div class="grid-cell col-10 project-showcase-cell">
+                <div class="content-tag">CASE_STUDIES // ARCHIVE_026</div>
+                <h2 class="section-big-title">SELECTED WORK</h2>
+                
+                <div class="project-grid">
+                    
+                    <!-- Card 1 -->
+                    <article class="project-card">
+                        <div class="project-card-header">
+                            <span class="project-id">PRJ_01 // CV_DEEP_LEARNING</span>
+                            <span class="project-status-pill">COMPLETED</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">NEUROVISION API</h3>
+                            <p class="project-description">A high-performance computer vision pipeline utilizing custom Convolutional Neural Networks (CNNs) for real-time semantic segmentation, designed to run with minimal inference latency.</p>
+                            <div class="project-tech-stack">
+                                <span class="stack-badge">Python</span>
+                                <span class="stack-badge">PyTorch</span>
+                                <span class="stack-badge">OpenCV</span>
+                                <span class="stack-badge">Flask API</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/nihan-ns/neurovision-api" target="_blank" rel="noopener noreferrer" class="project-cta-btn">
+                                <span>[ REPOSITORY ]</span>
+                                <i data-feather="github" class="btn-icon"></i>
+                            </a>
+                            <a href="#" class="project-cta-btn demo-btn">
+                                <span>[ LIVE DEMO ]</span>
+                                <i data-feather="external-link" class="btn-icon"></i>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Card 2 -->
+                    <article class="project-card">
+                        <div class="project-card-header">
+                            <span class="project-id">PRJ_02 // STAT_PREDICT</span>
+                            <span class="project-status-pill">COMPLETED</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">ALPHAPREDICT</h3>
+                            <p class="project-description">An end-to-end predictive analytics platform that ingests historical market indices, aggregates metrics, and runs ensemble-learning classifiers to forecast asset volatility.</p>
+                            <div class="project-tech-stack">
+                                <span class="stack-badge">Python</span>
+                                <span class="stack-badge">Scikit-Learn</span>
+                                <span class="stack-badge">Streamlit</span>
+                                <span class="stack-badge">PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/nihan-ns/alphapredict" target="_blank" rel="noopener noreferrer" class="project-cta-btn">
+                                <span>[ REPOSITORY ]</span>
+                                <i data-feather="github" class="btn-icon"></i>
+                            </a>
+                            <a href="#" class="project-cta-btn demo-btn">
+                                <span>[ DASHBOARD ]</span>
+                                <i data-feather="external-link" class="btn-icon"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="project-card">
+                        <div class="project-card-header">
+                            <span class="project-id">PRJ_03 // WEB_SYSTEM</span>
+                            <span class="project-status-pill">COMPLETED</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">SYNAPSE UI</h3>
+                            <p class="project-description">A lightweight, highly accessible vanilla CSS & JavaScript library inspired by Brutalist and Swiss typography layouts. Designed for lightning-fast loading speeds and clean design guides.</p>
+                            <div class="project-tech-stack">
+                                <span class="stack-badge">HTML5</span>
+                                <span class="stack-badge">Vanilla CSS</span>
+                                <span class="stack-badge">ES6 JS</span>
+                                <span class="stack-badge">Figma</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/nihan-ns/synapse-ui" target="_blank" rel="noopener noreferrer" class="project-cta-btn">
+                                <span>[ REPOSITORY ]</span>
+                                <i data-feather="github" class="btn-icon"></i>
+                            </a>
+                            <a href="#" class="project-cta-btn demo-btn">
+                                <span>[ DOCUMENTATION ]</span>
+                                <i data-feather="external-link" class="btn-icon"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Timeline & Experience -->
+        <section id="experience" class="grid-row experience-row">
+            <!-- Left Sidebar Section Label -->
+            <div class="grid-cell col-2 section-sidebar">
+                <div class="vertical-label">.TIMELINE</div>
+                <div class="vertical-number">04</div>
+            </div>
+            
+            <!-- Experience Content -->
+            <div class="grid-cell col-10 timeline-content-cell">
+                <div class="content-tag">LEADERSHIP_AND_ROLES</div>
+                <h2 class="section-big-title">EXPERIENCE & ENGAGEMENTS</h2>
+                
+                <div class="timeline-table">
+                    
+                    <!-- Row 1 -->
+                    <div class="timeline-row">
+                        <div class="timeline-col col-time">2025 - PRESENT</div>
+                        <div class="timeline-col col-details">
+                            <h3 class="timeline-role">AI CLUB RESEARCH LEAD</h3>
+                            <span class="timeline-org">University Technology Chapter</span>
+                            <p class="timeline-desc">Leading a cohort of 50+ students in exploratory machine learning workshops. Structuring curriculum, organizing hackathons, and developing collective open-source neural model implementations.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Row 2 -->
+                    <div class="timeline-row">
+                        <div class="timeline-col col-time">2024 - 2025</div>
+                        <div class="timeline-col col-details">
+                            <h3 class="timeline-role">OPEN SOURCE CONTRIBUTOR</h3>
+                            <span class="timeline-org">Data Visualization & ML Libraries</span>
+                            <p class="timeline-desc">Contributed to pipeline optimization patches for various Python libraries. Optimized data ingestion scripts reducing overhead for matrix computations by roughly 12%.</p>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="timeline-row">
+                        <div class="timeline-col col-time">2024</div>
+                        <div class="timeline-col col-details">
+                            <h3 class="timeline-role">TECHNICAL CORE COMMITTEE</h3>
+                            <span class="timeline-org">College Coding & Development Club</span>
+                            <p class="timeline-desc">Assisted in maintaining and deploying web portals for annual inter-college festivals. Built structural modules that handled real-time student registrations.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Education & Academics -->
+        <section id="education" class="grid-row education-row">
+            <!-- Left Sidebar Section Label -->
+            <div class="grid-cell col-2 section-sidebar">
+                <div class="vertical-label">.ACADEMICS</div>
+                <div class="vertical-number">05</div>
+            </div>
+            
+            <!-- Education Cards Grid -->
+            <div class="grid-cell col-10 education-content-cell">
+                <div class="content-tag">ACADEMIC_QUALIFICATIONS</div>
+                <h2 class="section-big-title">EDUCATION & ACCREDITATION</h2>
+                
+                <div class="education-grid">
+                    
+                    <!-- Degree Card -->
+                    <div class="edu-card">
+                        <div class="edu-header">
+                            <span class="edu-period">2024 - 2028 (EXPECTED)</span>
+                            <span class="edu-grade">CURRENT GPA // 9.2</span>
+                        </div>
+                        <h3 class="edu-degree">B.TECH IN ARTIFICIAL INTELLIGENCE & DATA SCIENCE</h3>
+                        <span class="edu-inst">APJ Abdul Kalam Technological University (KTU) / Affiliated College</span>
+                        <div class="edu-body">
+                            <span class="edu-subtitle">CORE SUBJECTS COVERED:</span>
+                            <ul class="edu-list">
+                                <li>Data Structures & Algorithms in C/Python</li>
+                                <li>Discrete Mathematical Structures & Linear Algebra</li>
+                                <li>Probability, Statistics, and Stochastic Processes</li>
+                                <li>Database Design, Schema Architecture & SQL</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Certifications & Awards Card -->
+                    <div class="edu-card awards-card">
+                        <div class="edu-header">
+                            <span class="edu-period">ACCREDITATIONS</span>
+                            <span class="edu-grade">VALIDATED</span>
+                        </div>
+                        <h3 class="edu-degree">CERTIFICATIONS & KEY MILESTONES</h3>
+                        <div class="edu-body">
+                            <div class="cert-item">
+                                <span class="cert-meta">GOOGLE // 2025</span>
+                                <h4 class="cert-name">Advanced Data Analytics Professional Certificate</h4>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-meta">DEEPLEARNING.AI // 2024</span>
+                                <h4 class="cert-name">TensorFlow Developer Professional Certificate</h4>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-meta">HACKATHON // 2025</span>
+                                <h4 class="cert-name">Top 10 Finisher - Smart College AI Hack</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Contact Inquiry -->
+        <section id="contact" class="grid-row contact-row">
+            <!-- Left Sidebar Section Label -->
+            <div class="grid-cell col-2 section-sidebar">
+                <div class="vertical-label">.CONTACT</div>
+                <div class="vertical-number">06</div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="grid-cell col-6 contact-form-cell">
+                <div class="content-tag">SECURE_COMMUNICATION_CHANNEL</div>
+                <h2 class="section-cell-title">INITIATE COLLABORATION</h2>
+                
+                <form id="portfolio-contact-form" class="brutalist-form">
+                    <div class="form-group">
+                        <label for="form-name" class="form-label">01 / FULL NAME</label>
+                        <input type="text" id="form-name" class="form-input" placeholder="ENTER NAME HERE..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email" class="form-label">02 / EMAIL ADDRESS</label>
+                        <input type="email" id="form-email" class="form-input" placeholder="ENTER EMAIL ADDRESS HERE..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-subject" class="form-label">03 / INQUIRY TYPE</label>
+                        <select id="form-subject" class="form-input custom-select" required>
+                            <option value="" disabled selected>SELECT SUBJECT...</option>
+                            <option value="research">Academic / ML Research Cooperation</option>
+                            <option value="internship">Internship Opportunity / Recruitment</option>
+                            <option value="freelance">Custom Web Interface Architecture</option>
+                            <option value="general">General / Say Hello</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message" class="form-label">04 / BRIEF INQUIRY OUTLINE</label>
+                        <textarea id="form-message" rows="4" class="form-input" placeholder="OUTLINE YOUR MESSAGE..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="form-submit-btn">
+                        <span class="btn-text">TRANSMIT INQUIRY</span>
+                        <span class="btn-arrow"><i data-feather="send"></i></span>
+                    </button>
+                </form>
+                <div id="form-notification" class="form-notification hidden"></div>
+            </div>
+            
+            <!-- Contact Sidebar details -->
+            <div class="grid-cell col-4 contact-details-cell">
+                <div class="content-tag">DIGITAL_COORDINATES</div>
+                <h2 class="section-cell-title">NETWORKS</h2>
+                
+                <div class="coordinates-grid">
+                    <a href="mailto:nihanns.dev@gmail.com" class="coordinate-link">
+                        <span class="coord-label">PRIMARY EMAIL //</span>
+                        <span class="coord-val underline-hover">nihanns.dev@gmail.com</span>
+                    </a>
+                    <a href="https://github.com/nihan-ns" target="_blank" rel="noopener noreferrer" class="coordinate-link">
+                        <span class="coord-label">GITHUB INDEX //</span>
+                        <span class="coord-val underline-hover">github.com/nihan-ns</span>
+                    </a>
+                    <a href="https://linkedin.com/in/nihan-ns" target="_blank" rel="noopener noreferrer" class="coordinate-link">
+                        <span class="coord-label">LINKEDIN //</span>
+                        <span class="coord-val underline-hover">linkedin.com/in/nihan-ns</span>
+                    </a>
+                    <div class="coordinate-link text-only">
+                        <span class="coord-label">TIME_ZONE //</span>
+                        <span class="coord-val">IST (GMT +5:30)</span>
+                    </div>
+                </div>
+                
+                <!-- Bottom Decorative Barcode -->
+                <div class="barcode-wrapper">
+                    <div class="barcode-lines">
+                        <span class="b-line w-1"></span><span class="b-line w-2"></span><span class="b-line w-1"></span>
+                        <span class="b-line w-3"></span><span class="b-line w-1"></span><span class="b-line w-2"></span>
+                        <span class="b-line w-1"></span><span class="b-line w-3"></span><span class="b-line w-2"></span>
+                        <span class="b-line w-1"></span><span class="b-line w-1"></span><span class="b-line w-2"></span>
+                        <span class="b-line w-3"></span><span class="b-line w-1"></span><span class="b-line w-1"></span>
+                    </div>
+                    <div class="barcode-label">MODEL_REINFORCE_v2.0</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="grid-row footer-row">
+            <div class="grid-cell col-12 footer-cell">
+                <div class="footer-left">
+                    <span>DESIGN SYSTEM // SWISS_BRUTALIST_01</span>
+                </div>
+                <div class="footer-center">
+                    <span>MADE WITH RAW LOGIC & CSS</span>
+                </div>
+                <div class="footer-right">
+                    <span>NIHAN N S © 2026 // ALL RIGHTS SECURED</span>
+                </div>
+            </div>
+        </footer>
+        
+    </div>
+
+    <!-- Active reading indicator dot -->
+    <div class="reading-indicator-wrapper">
+        <span class="reading-indicator-label">TOC_SYNC: </span>
+        <span id="reading-indicator-section">HERO</span>
+        <span class="pulse-dot"></span>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
